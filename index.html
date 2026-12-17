@@ -1,0 +1,724 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>حفظ الأرقام تلقائياً | Auto Save Contacts — اشتراك 1$ شهرياً</title>
+<meta name="description" content="تطبيق يحفظ أرقام جهات الاتصال تلقائياً على جهازك بأمان تام. خصوصية كاملة، يعمل دون إنترنت، بدون تتبع. اشتراك شهري بـ 1$ من شهر إلى 12 شهراً.">
+<meta name="keywords" content="حفظ الأرقام تلقائياً, تطبيق جهات الاتصال, حفظ جهات الاتصال, Auto Save Contacts, تطبيق أندرويد, حفظ الأرقام">
+<link rel="canonical" href="https://autosave-contacts.vercel.app/" />
+
+<!-- Open Graph -->
+<meta property="og:type" content="website" />
+<meta property="og:title" content="حفظ الأرقام تلقائياً | Auto Save Contacts" />
+<meta property="og:description" content="تطبيق يحفظ أرقام جهات الاتصال تلقائياً على جهازك بأمان تام. اشتراك 1$ شهرياً." />
+<meta property="og:url" content="https://autosave-contacts.vercel.app/" />
+<meta property="og:image" content="https://autosave-contacts.vercel.app/og-image.jpg" />
+<meta property="og:locale" content="ar_AR" />
+<meta property="og:locale:alternate" content="en_US" />
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="حفظ الأرقام تلقائياً | Auto Save Contacts" />
+<meta name="twitter:description" content="تطبيق يحفظ أرقام جهات الاتصال تلقائياً على جهازك بأمان تام. اشتراك 1$ شهرياً." />
+<meta name="twitter:image" content="https://autosave-contacts.vercel.app/og-image.jpg" />
+
+<!-- Schema: SoftwareApplication -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "حفظ الأرقام تلقائياً | Auto Save Contacts",
+  "alternateName": "Auto Save Contacts",
+  "operatingSystem": "Android, iOS",
+  "applicationCategory": "UtilitiesApplication",
+  "description": "تطبيق يحفظ أرقام جهات الاتصال تلقائياً على جهازك بأمان تام. اشتراك شهري بـ 1 دولار أمريكي من شهر إلى 12 شهراً، مع طرق دفع متعددة.",
+  "inLanguage": ["ar", "en"],
+  "url": "https://autosave-contacts.vercel.app/",
+  "offers": {
+    "@type": "Offer",
+    "price": "1",
+    "priceCurrency": "USD",
+    "availability": "https://schema.org/InStock",
+    "url": "https://autosave-contacts.vercel.app/#pricing"
+  },
+  "featureList": [
+    "حفظ تلقائي للأرقام",
+    "خصوصية كاملة - البيانات على الجهاز",
+    "يعمل دون إنترنت",
+    "بدون تتبع أو إعلانات"
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "Auto Save Contacts",
+    "url": "https://autosave-contacts.vercel.app/",
+    "email": "applicationsdeveloper6838@gmail.com"
+  }
+}
+</script>
+
+<!-- Schema: FAQPage -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "كيف يحفظ التطبيق الأرقام تلقائياً؟",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "يحفظ التطبيق أرقام جهات الاتصال مباشرة على جهازك فور استلامها، دون الحاجة لأي خطوات إضافية."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "كم سعر الاشتراك؟",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "السعر 1 دولار أمريكي شهرياً، ويمكنك اختيار مدة من شهر واحد حتى 12 شهراً. الإجمالي = عدد الأشهر × 1 دولار."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "هل التطبيق يجمع بياناتي؟",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "لا. جميع البيانات تبقى على جهازك ولا تُرسل لأي خادم، ولا يوجد تتبع أو إعلانات أو مشاركة مع أطراف ثالثة."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "هل يعمل التطبيق دون إنترنت؟",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "نعم، يعمل التطبيق بشكل كامل دون الحاجة لاتصال إنترنت."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "ما طرق الدفع المتاحة؟",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "ندعم المحافظ الإلكترونية (PayPal ومحافظ محلية)، والدفع عبر واتساب، وبوابات دفع متعددة محلية وعالمية."
+      }
+    }
+  ]
+}
+</script>
+
+<style>
+  :root {
+    --primary: #2563eb;
+    --primary-dark: #1e40af;
+    --accent: #10b981;
+    --bg: #f8fafc;
+    --card: #ffffff;
+    --text: #0f172a;
+    --muted: #64748b;
+    --border: #e2e8f0;
+    --gold: #f59e0b;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: 'Segoe UI', Tahoma, 'Cairo', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.7;
+    overflow-x: hidden;
+  }
+  body[dir="ltr"] { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif; }
+
+  .nav {
+    position: sticky; top: 0; z-index: 100;
+    background: rgba(255,255,255,0.85);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border);
+  }
+  .nav-inner {
+    max-width: 1100px; margin: 0 auto; padding: 14px 20px;
+    display: flex; align-items: center; justify-content: space-between;
+  }
+  .logo {
+    display: flex; align-items: center; gap: 10px;
+    font-weight: 800; font-size: 1.05rem; color: var(--text);
+  }
+  .logo-icon {
+    width: 36px; height: 36px;
+    background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+    border-radius: 10px; display: grid; place-items: center;
+    color: #fff; font-size: 1.1rem;
+  }
+  .lang-toggle {
+    display: flex; background: var(--bg);
+    border: 1px solid var(--border); border-radius: 30px; padding: 4px;
+  }
+  .lang-toggle button {
+    border: none; background: transparent; padding: 6px 14px;
+    border-radius: 20px; cursor: pointer; font-size: 0.82rem;
+    font-weight: 600; color: var(--muted); font-family: inherit;
+    transition: all 0.25s ease;
+  }
+  .lang-toggle button.active { background: var(--primary); color: #fff; }
+
+  .hero {
+    max-width: 1100px; margin: 0 auto; padding: 70px 20px 50px;
+    display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 48px; align-items: center;
+  }
+  .hero-content h1 {
+    font-size: clamp(1.9rem, 5vw, 3rem); line-height: 1.25;
+    font-weight: 800; margin-bottom: 18px;
+  }
+  .hero-content h1 span {
+    background: linear-gradient(135deg, var(--primary), var(--accent));
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+  }
+  .hero-content p {
+    color: var(--muted); font-size: 1.05rem;
+    margin-bottom: 28px; max-width: 520px;
+  }
+  .hero-buttons { display: flex; flex-wrap: wrap; gap: 12px; }
+  .btn {
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 14px 26px; border-radius: 14px; text-decoration: none;
+    font-weight: 700; font-size: 0.95rem; transition: all 0.25s ease;
+    border: none; cursor: pointer; font-family: inherit;
+  }
+  .btn-primary {
+    background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+    color: #fff; box-shadow: 0 8px 24px rgba(37, 99, 235, 0.3);
+  }
+  .btn-primary:hover { transform: translateY(-3px); box-shadow: 0 12px 30px rgba(37, 99, 235, 0.4); }
+  .btn-ghost { background: #fff; color: var(--text); border: 1px solid var(--border); }
+  .btn-ghost:hover { border-color: var(--primary); color: var(--primary); }
+
+  .hero-visual { display: grid; place-items: center; }
+  .phone {
+    width: 260px; height: 520px; background: #0f172a;
+    border-radius: 38px; padding: 12px;
+    box-shadow: 0 30px 70px rgba(15, 23, 42, 0.3);
+    position: relative; animation: floatPhone 6s ease-in-out infinite;
+  }
+  @keyframes floatPhone { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-14px); } }
+  .phone-screen {
+    width: 100%; height: 100%;
+    background: linear-gradient(160deg, #eff6ff, #dbeafe);
+    border-radius: 28px; padding: 24px 16px;
+    display: flex; flex-direction: column; gap: 10px; overflow: hidden;
+  }
+  .phone-notch {
+    position: absolute; top: 12px; left: 50%; transform: translateX(-50%);
+    width: 80px; height: 22px; background: #0f172a;
+    border-radius: 0 0 14px 14px; z-index: 2;
+  }
+  .contact-row {
+    background: #fff; border-radius: 14px; padding: 10px;
+    display: flex; align-items: center; gap: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    animation: slideIn 0.6s ease both;
+  }
+  .contact-row:nth-child(2) { animation-delay: 0.1s; }
+  .contact-row:nth-child(3) { animation-delay: 0.2s; }
+  .contact-row:nth-child(4) { animation-delay: 0.3s; }
+  .contact-row:nth-child(5) { animation-delay: 0.4s; }
+  .contact-row:nth-child(6) { animation-delay: 0.5s; }
+  @keyframes slideIn { from { opacity: 0; transform: translateX(16px); } to { opacity: 1; transform: translateX(0); } }
+  .avatar {
+    width: 34px; height: 34px; border-radius: 50%;
+    background: linear-gradient(135deg, var(--primary), var(--accent));
+    color: #fff; display: grid; place-items: center;
+    font-weight: 700; font-size: 0.8rem; flex-shrink: 0;
+  }
+  .contact-info { flex: 1; min-width: 0; }
+  .contact-info .name {
+    font-size: 0.78rem; font-weight: 700; color: var(--text);
+    white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+  }
+  .contact-info .num {
+    font-size: 0.68rem; color: var(--muted);
+    direction: ltr; text-align: start; letter-spacing: 0.3px;
+  }
+  .check { color: var(--accent); font-size: 0.95rem; flex-shrink: 0; }
+
+  .section-head { text-align: center; margin-bottom: 40px; }
+  .section-head h2 {
+    font-size: clamp(1.4rem, 3.5vw, 2rem);
+    font-weight: 800; margin-bottom: 8px;
+  }
+  .section-head p { color: var(--muted); font-size: 0.98rem; }
+
+  .features { max-width: 1100px; margin: 0 auto; padding: 50px 20px; }
+  .features-grid {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 18px;
+  }
+  .feature-card {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: 18px; padding: 26px 22px; transition: all 0.25s ease;
+  }
+  .feature-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 16px 36px rgba(15, 23, 42, 0.08);
+    border-color: #c7d2fe;
+  }
+  .feature-icon {
+    width: 46px; height: 46px; border-radius: 12px;
+    background: linear-gradient(135deg, #eff6ff, #dbeafe);
+    display: grid; place-items: center; font-size: 1.3rem; margin-bottom: 14px;
+  }
+  .feature-card h3 { font-size: 1.02rem; font-weight: 700; margin-bottom: 6px; }
+  .feature-card p { color: var(--muted); font-size: 0.88rem; }
+
+  .pricing { max-width: 1100px; margin: 0 auto; padding: 50px 20px; }
+  .pricing-card {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: 24px; padding: 36px 32px;
+    box-shadow: 0 16px 40px rgba(37, 99, 235, 0.08);
+    position: relative; overflow: hidden;
+    max-width: 760px; margin: 0 auto;
+  }
+  .pricing-card::before {
+    content: ''; position: absolute; top: 0; left: 0; right: 0; height: 5px;
+    background: linear-gradient(90deg, var(--primary), var(--accent), var(--gold));
+  }
+  .price-top {
+    display: flex; align-items: center; justify-content: space-between;
+    flex-wrap: wrap; gap: 16px; margin-bottom: 24px;
+  }
+  .price-main { display: flex; align-items: baseline; gap: 8px; }
+  .price-main .amount {
+    font-size: 3rem; font-weight: 800; color: var(--primary); line-height: 1;
+  }
+  .price-main .per { font-size: 1rem; color: var(--muted); font-weight: 600; }
+  .price-badge {
+    background: #ecfdf5; color: #047857; border: 1px solid #a7f3d0;
+    padding: 6px 14px; border-radius: 30px; font-size: 0.82rem; font-weight: 700;
+  }
+  .duration-label { font-size: 0.9rem; font-weight: 700; margin-bottom: 10px; color: var(--text); }
+  .duration-grid {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(80px, 1fr));
+    gap: 8px; margin-bottom: 20px;
+  }
+  .duration-btn {
+    background: var(--bg); border: 2px solid var(--border);
+    border-radius: 12px; padding: 12px 6px; cursor: pointer;
+    font-family: inherit; font-weight: 700; font-size: 0.9rem;
+    color: var(--text); transition: all 0.2s ease; text-align: center;
+  }
+  .duration-btn small {
+    display: block; font-size: 0.7rem; font-weight: 500;
+    color: var(--muted); margin-top: 2px;
+  }
+  .duration-btn:hover { border-color: var(--primary); background: #eff6ff; }
+  .duration-btn.active {
+    background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+    border-color: var(--primary); color: #fff;
+  }
+  .duration-btn.active small { color: rgba(255,255,255,0.85); }
+  .total-box {
+    background: linear-gradient(135deg, #eff6ff, #dbeafe);
+    border-radius: 14px; padding: 18px 20px;
+    display: flex; align-items: center; justify-content: space-between;
+    flex-wrap: wrap; gap: 10px; margin-bottom: 22px;
+  }
+  .total-box .label { font-size: 0.9rem; color: var(--muted); font-weight: 600; }
+  .total-box .value {
+    font-size: 1.6rem; font-weight: 800; color: var(--primary); direction: ltr;
+  }
+  .pricing-note { font-size: 0.82rem; color: var(--muted); text-align: center; margin-top: 14px; }
+
+  .payments { max-width: 1100px; margin: 0 auto; padding: 20px 20px 50px; }
+  .payments-grid {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 14px;
+  }
+  .pay-card {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: 14px; padding: 20px 14px; text-align: center;
+    transition: all 0.25s ease;
+  }
+  .pay-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 28px rgba(15, 23, 42, 0.08);
+    border-color: #c7d2fe;
+  }
+  .pay-icon { font-size: 1.8rem; margin-bottom: 8px; }
+  .pay-card h4 { font-size: 0.9rem; font-weight: 700; margin-bottom: 2px; }
+  .pay-card p { font-size: 0.75rem; color: var(--muted); }
+  .payments-note { text-align: center; margin-top: 20px; font-size: 0.88rem; color: var(--muted); }
+
+  /* ===== FAQ ===== */
+  .faq { max-width: 900px; margin: 0 auto; padding: 40px 20px 60px; }
+  .faq-list { display: flex; flex-direction: column; gap: 12px; }
+  .faq-item {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: 14px; padding: 18px 22px;
+  }
+  .faq-item h3 { font-size: 0.98rem; font-weight: 700; margin-bottom: 6px; }
+  .faq-item p { color: var(--muted); font-size: 0.88rem; }
+
+  .cta { max-width: 1100px; margin: 30px auto 60px; padding: 0 20px; }
+  .cta-box {
+    background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+    border-radius: 24px; padding: 48px 32px; text-align: center;
+    color: #fff; position: relative; overflow: hidden;
+  }
+  .cta-box::before {
+    content: ''; position: absolute; top: -60%; right: -20%;
+    width: 400px; height: 400px;
+    background: radial-gradient(circle, rgba(255,255,255,0.15), transparent 70%);
+  }
+  .cta-box h2 { font-size: clamp(1.3rem, 3vw, 1.8rem); margin-bottom: 10px; position: relative; }
+  .cta-box p { opacity: 0.9; margin-bottom: 24px; position: relative; font-size: 0.95rem; }
+  .cta-box .btn { background: #fff; color: var(--primary); position: relative; }
+  .cta-box .btn:hover { transform: translateY(-3px); box-shadow: 0 12px 30px rgba(0,0,0,0.25); }
+
+  .footer {
+    border-top: 1px solid var(--border); padding: 28px 20px;
+    text-align: center; color: var(--muted); font-size: 0.85rem;
+  }
+  .footer a { color: var(--primary); text-decoration: none; font-weight: 600; }
+  .footer-links {
+    display: flex; justify-content: center; gap: 20px;
+    flex-wrap: wrap; margin-bottom: 12px;
+  }
+
+  .lang-ar, .lang-en { display: none; }
+  body[dir="rtl"] .lang-ar { display: block; }
+  body[dir="ltr"] .lang-en { display: block; }
+
+  @media (max-width: 860px) {
+    .hero { grid-template-columns: 1fr; text-align: center; padding-top: 48px; }
+    .hero-content p { margin-inline: auto; }
+    .hero-buttons { justify-content: center; }
+    .phone { transform: scale(0.9); }
+  }
+  @media (max-width: 480px) {
+    .nav-inner { padding: 12px 16px; }
+    .logo span { display: none; }
+    .phone { width: 220px; height: 440px; }
+    .cta-box { padding: 36px 20px; }
+    .pricing-card { padding: 26px 20px; }
+    .price-main .amount { font-size: 2.4rem; }
+  }
+</style>
+</head>
+<body dir="rtl">
+
+<!-- Navbar -->
+<nav class="nav">
+  <div class="nav-inner">
+    <div class="logo">
+      <div class="logo-icon">📇</div>
+      <span class="lang-ar">حفظ الأرقام</span>
+      <span class="lang-en">Auto Save Contacts</span>
+    </div>
+    <div class="lang-toggle">
+      <button id="btn-ar" class="active" onclick="setLang('ar')">العربية</button>
+      <button id="btn-en" onclick="setLang('en')">English</button>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero -->
+<section class="hero">
+  <div class="hero-content">
+    <h1 class="lang-ar">احفظ أرقامك <span>تلقائياً</span> وبأمان تام</h1>
+    <h1 class="lang-en">Save Your Numbers <span>Automatically</span> & Securely</h1>
+    <p class="lang-ar">تطبيق بسيط يحفظ أرقام جهات الاتصال على جهازك مباشرة. لا يجمع بياناتك، لا يتتبعك، ولا يشارك معلوماتك مع أي طرف.</p>
+    <p class="lang-en">A simple app that saves contact numbers directly to your device. No data collection, no tracking, no sharing with anyone.</p>
+    <div class="hero-buttons">
+      <a class="btn btn-primary" href="#pricing">
+        <span class="lang-ar">⬇️ اشترك الآن</span>
+        <span class="lang-en">⬇️ Subscribe Now</span>
+      </a>
+      <a class="btn btn-ghost" href="#features">
+        <span class="lang-ar">المميزات</span>
+        <span class="lang-en">Features</span>
+      </a>
+    </div>
+  </div>
+
+  <div class="hero-visual">
+    <div class="phone">
+      <div class="phone-notch"></div>
+      <div class="phone-screen">
+        <div class="contact-row">
+          <div class="avatar">1</div>
+          <div class="contact-info">
+            <div class="name lang-ar">عميل جديد 1</div>
+            <div class="name lang-en">New Client 1</div>
+            <div class="num">+967 *** *** ***</div>
+          </div>
+          <div class="check">✔</div>
+        </div>
+        <div class="contact-row">
+          <div class="avatar">2</div>
+          <div class="contact-info">
+            <div class="name lang-ar">عميل جديد 2</div>
+            <div class="name lang-en">New Client 2</div>
+            <div class="num">+967 *** *** ***</div>
+          </div>
+          <div class="check">✔</div>
+        </div>
+        <div class="contact-row">
+          <div class="avatar">3</div>
+          <div class="contact-info">
+            <div class="name lang-ar">عميل جديد 3</div>
+            <div class="name lang-en">New Client 3</div>
+            <div class="num">+967 *** *** ***</div>
+          </div>
+          <div class="check">✔</div>
+        </div>
+        <div class="contact-row">
+          <div class="avatar">4</div>
+          <div class="contact-info">
+            <div class="name lang-ar">عميل جديد 4</div>
+            <div class="name lang-en">New Client 4</div>
+            <div class="num">+967 *** *** ***</div>
+          </div>
+          <div class="check">✔</div>
+        </div>
+        <div class="contact-row">
+          <div class="avatar">5</div>
+          <div class="contact-info">
+            <div class="name lang-ar">عميل جديد 5</div>
+            <div class="name lang-en">New Client 5</div>
+            <div class="num">+967 *** *** ***</div>
+          </div>
+          <div class="check">✔</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Features -->
+<section class="features" id="features">
+  <div class="section-head">
+    <h2 class="lang-ar">لماذا هذا التطبيق؟</h2>
+    <h2 class="lang-en">Why This App?</h2>
+    <p class="lang-ar">بسيط، سريع، وآمن — مصمم لراحتك</p>
+    <p class="lang-en">Simple, fast, and secure — built for your comfort</p>
+  </div>
+  <div class="features-grid">
+    <div class="feature-card">
+      <div class="feature-icon">⚡</div>
+      <h3 class="lang-ar">حفظ تلقائي</h3>
+      <h3 class="lang-en">Auto Save</h3>
+      <p class="lang-ar">يحفظ الأرقام فوراً دون أي خطوات إضافية.</p>
+      <p class="lang-en">Saves numbers instantly with no extra steps.</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">🔒</div>
+      <h3 class="lang-ar">خصوصية كاملة</h3>
+      <h3 class="lang-en">Full Privacy</h3>
+      <p class="lang-ar">بياناتك تبقى على جهازك ولا تُرسل لأي خادم.</p>
+      <p class="lang-en">Your data stays on your device and is never uploaded.</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">📱</div>
+      <h3 class="lang-ar">يعمل دون إنترنت</h3>
+      <h3 class="lang-en">Works Offline</h3>
+      <p class="lang-ar">يعمل بشكل كامل دون الحاجة لاتصال.</p>
+      <p class="lang-en">Fully functional without an internet connection.</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">🚫</div>
+      <h3 class="lang-ar">بدون تتبع</h3>
+      <h3 class="lang-en">No Tracking</h3>
+      <p class="lang-ar">لا إعلانات، لا تتبع، لا مشاركة مع أطراف ثالثة.</p>
+      <p class="lang-en">No ads, no tracking, no sharing with third parties.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Pricing -->
+<section class="pricing" id="pricing">
+  <div class="section-head">
+    <h2 class="lang-ar">خطة الاشتراك</h2>
+    <h2 class="lang-en">Subscription Plan</h2>
+    <p class="lang-ar">سعر موحّد وبسيط — اختر المدة التي تناسبك</p>
+    <p class="lang-en">Simple, flat pricing — choose the duration that suits you</p>
+  </div>
+  <div class="pricing-card">
+    <div class="price-top">
+      <div class="price-main">
+        <span class="amount">$1</span>
+        <span class="per lang-ar">/ شهرياً</span>
+        <span class="per lang-en">/ month</span>
+      </div>
+      <div class="price-badge lang-ar">✓ من شهر واحد حتى 12 شهراً</div>
+      <div class="price-badge lang-en">✓ From 1 to 12 months</div>
+    </div>
+    <div class="duration-label lang-ar">اختر مدة الاشتراك:</div>
+    <div class="duration-label lang-en">Choose your duration:</div>
+    <div class="duration-grid" id="durationGrid">
+      <button class="duration-btn" data-months="1">1 <small>شهر</small></button>
+      <button class="duration-btn" data-months="2">2 <small>شهرين</small></button>
+      <button class="duration-btn" data-months="3">3 <small>أشهر</small></button>
+      <button class="duration-btn" data-months="4">4 <small>أشهر</small></button>
+      <button class="duration-btn" data-months="5">5 <small>أشهر</small></button>
+      <button class="duration-btn" data-months="6">6 <small>أشهر</small></button>
+      <button class="duration-btn" data-months="7">7 <small>أشهر</small></button>
+      <button class="duration-btn" data-months="8">8 <small>أشهر</small></button>
+      <button class="duration-btn" data-months="9">9 <small>أشهر</small></button>
+      <button class="duration-btn" data-months="10">10 <small>أشهر</small></button>
+      <button class="duration-btn" data-months="11">11 <small>شهراً</small></button>
+      <button class="duration-btn active" data-months="12">12 <small>شهراً (سنة)</small></button>
+    </div>
+    <div class="total-box">
+      <span class="label lang-ar">الإجمالي المستحق:</span>
+      <span class="label lang-en">Total Due:</span>
+      <span class="value" id="totalValue">$12</span>
+    </div>
+    <p class="pricing-note lang-ar">💡 يمكنك اختيار أي عدد من الأشهر بين 1 و 12 شهراً. السعر 1$ لكل شهر.</p>
+    <p class="pricing-note lang-en">💡 You can choose any number of months between 1 and 12. Price is $1 per month.</p>
+  </div>
+</section>
+
+<!-- Payment Methods -->
+<section class="payments">
+  <div class="section-head">
+    <h2 class="lang-ar">طرق الدفع المتاحة</h2>
+    <h2 class="lang-en">Available Payment Methods</h2>
+    <p class="lang-ar">ندعم عدة بوابات وطرق دفع مرنة</p>
+    <p class="lang-en">We support multiple gateways and flexible payment methods</p>
+  </div>
+  <div class="payments-grid">
+    <div class="pay-card">
+      <div class="pay-icon">📲</div>
+      <h4 class="lang-ar">محافظ إلكترونية</h4>
+      <h4 class="lang-en">E-Wallets</h4>
+      <p class="lang-ar">PayPal / محافظ محلية</p>
+      <p class="lang-en">PayPal / Local wallets</p>
+    </div>
+    <div class="pay-card">
+      <div class="pay-icon">💬</div>
+      <h4 class="lang-ar">الدفع عبر واتساب</h4>
+      <h4 class="lang-en">Via WhatsApp</h4>
+      <p class="lang-ar">تنسيق مباشر</p>
+      <p class="lang-en">Direct coordination</p>
+    </div>
+    <div class="pay-card">
+      <div class="pay-icon">🌍</div>
+      <h4 class="lang-ar">بوابات متعددة</h4>
+      <h4 class="lang-en">Multiple Gateways</h4>
+      <p class="lang-ar">خيارات محلية وعالمية</p>
+      <p class="lang-en">Local & global options</p>
+    </div>
+  </div>
+  <p class="payments-note lang-ar">📌 لمعرفة طرق الدفع المتاحة في بلدك، تواصل معنا عبر واتساب.</p>
+  <p class="payments-note lang-en">📌 To learn which payment methods are available in your country, contact us via WhatsApp.</p>
+</section>
+
+<!-- FAQ (visible + matches schema) -->
+<section class="faq" id="faq">
+  <div class="section-head">
+    <h2 class="lang-ar">الأسئلة الشائعة</h2>
+    <h2 class="lang-en">Frequently Asked Questions</h2>
+  </div>
+  <div class="faq-list">
+    <div class="faq-item">
+      <h3 class="lang-ar">كيف يحفظ التطبيق الأرقام تلقائياً؟</h3>
+      <h3 class="lang-en">How does the app save numbers automatically?</h3>
+      <p class="lang-ar">يحفظ التطبيق أرقام جهات الاتصال مباشرة على جهازك فور استلامها، دون الحاجة لأي خطوات إضافية.</p>
+      <p class="lang-en">It saves contact numbers directly to your device as soon as they arrive, with no extra steps.</p>
+    </div>
+    <div class="faq-item">
+      <h3 class="lang-ar">كم سعر الاشتراك؟</h3>
+      <h3 class="lang-en">How much does the subscription cost?</h3>
+      <p class="lang-ar">السعر 1 دولار أمريكي شهرياً، ويمكنك اختيار مدة من شهر واحد حتى 12 شهراً. الإجمالي = عدد الأشهر × 1 دولار.</p>
+      <p class="lang-en">The price is $1 USD per month, and you can choose a duration from 1 to 12 months. Total = months × $1.</p>
+    </div>
+    <div class="faq-item">
+      <h3 class="lang-ar">هل التطبيق يجمع بياناتي؟</h3>
+      <h3 class="lang-en">Does the app collect my data?</h3>
+      <p class="lang-ar">لا. جميع البيانات تبقى على جهازك ولا تُرسل لأي خادم، ولا يوجد تتبع أو إعلانات أو مشاركة مع أطراف ثالثة.</p>
+      <p class="lang-en">No. All data stays on your device and is never sent to any server. No tracking, ads, or third-party sharing.</p>
+    </div>
+    <div class="faq-item">
+      <h3 class="lang-ar">هل يعمل التطبيق دون إنترنت؟</h3>
+      <h3 class="lang-en">Does the app work offline?</h3>
+      <p class="lang-ar">نعم، يعمل التطبيق بشكل كامل دون الحاجة لاتصال إنترنت.</p>
+      <p class="lang-en">Yes, the app works fully without an internet connection.</p>
+    </div>
+    <div class="faq-item">
+      <h3 class="lang-ar">ما طرق الدفع المتاحة؟</h3>
+      <h3 class="lang-en">What payment methods are available?</h3>
+      <p class="lang-ar">ندعم المحافظ الإلكترونية (PayPal ومحافظ محلية)، والدفع عبر واتساب، وبوابات دفع متعددة محلية وعالمية.</p>
+      <p class="lang-en">We support e-wallets (PayPal and local wallets), payment via WhatsApp, and multiple local and global gateways.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta" id="download">
+  <div class="cta-box">
+    <h2 class="lang-ar">ابدأ الآن وحافظ على أرقامك</h2>
+    <h2 class="lang-en">Start Now & Keep Your Numbers Safe</h2>
+    <p class="lang-ar">اشترك بـ 1$ شهرياً واستمتع بتجربة سلسة وآمنة.</p>
+    <p class="lang-en">Subscribe for $1/month and enjoy a smooth, secure experience.</p>
+    <a class="btn" href="https://wa.me/967774440982" target="_blank" rel="noopener">
+      <span class="lang-ar">💬 تواصل عبر واتساب</span>
+      <span class="lang-en">💬 Contact via WhatsApp</span>
+    </a>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="footer-links">
+    <a href="privacy-policy.html">
+      <span class="lang-ar">سياسة الخصوصية</span>
+      <span class="lang-en">Privacy Policy</span>
+    </a>
+    <a href="https://wa.me/967774440982" target="_blank" rel="noopener">
+      <span class="lang-ar">واتساب</span>
+      <span class="lang-en">WhatsApp</span>
+    </a>
+    <a href="mailto:applicationsdeveloper6838@gmail.com">
+      <span class="lang-ar">البريد</span>
+      <span class="lang-en">Email</span>
+    </a>
+  </div>
+  <p class="lang-ar">© 2026 تطبيق حفظ الأرقام تلقائياً · جميع الحقوق محفوظة</p>
+  <p class="lang-en">© 2026 Auto Save Contacts App · All rights reserved</p>
+</footer>
+
+<script>
+  function setLang(lang) {
+    const body = document.body;
+    const btnAr = document.getElementById('btn-ar');
+    const btnEn = document.getElementById('btn-en');
+    if (lang === 'ar') {
+      body.setAttribute('dir', 'rtl');
+      body.setAttribute('lang', 'ar');
+      btnAr.classList.add('active');
+      btnEn.classList.remove('active');
+    } else {
+      body.setAttribute('dir', 'ltr');
+      body.setAttribute('lang', 'en');
+      btnEn.classList.add('active');
+      btnAr.classList.remove('active');
+    }
+    localStorage.setItem('lp_lang', lang);
+  }
+  (function() {
+    const saved = localStorage.getItem('lp_lang');
+    if (saved === 'en') setLang('en');
+  })();
+
+  const grid = document.getElementById('durationGrid');
+  const totalValue = document.getElementById('totalValue');
+  grid.addEventListener('click', (e) => {
+    const btn = e.target.closest('.duration-btn');
+    if (!btn) return;
+    document.querySelectorAll('.duration-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    const months = parseInt(btn.dataset.months, 10);
+    totalValue.textContent = '$' + months;
+  });
+</script>
+
+</body>
+</html>
